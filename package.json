@@ -54,7 +54,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.14.0",
-    "lighthouse": "^13.6.0",
+    "lighthouse": "^13.9.1",
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.33",
     "postcss-loader": "^8.2.1",
